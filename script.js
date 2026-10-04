@@ -227,9 +227,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 apple: 'https://music.apple.com/no/playlist/soothing-creek-sounds/pl.u-WabZv4PSel2aWWE'
             },
             'modal6': {
-                spotify: 'https://open.spotify.com/playlist/6eAkOpgDdauoC53IBkMKkD?si=613c0cdb4d5842e9',
-                youtube: 'https://music.youtube.com/playlist?list=PLbeAGNc9R54cLk4ygJ5ES4VH-_RV7Q-Ys&feature=shared',
-                apple: 'https://music.apple.com/no/playlist/gentle-rainstorm-sounds/pl.u-8aAVZ5jHvL2zNNX'
+                spotify: 'https://open.spotify.com/playlist/5Bwlvz5RNCnK2hG11dmkNF?si=5aa674a437c343b1',
+                apple: 'https://music.apple.com/no/playlist/steady-rain-sounds-10-hours-rain-for-sleeping/pl.u-NpXm9q3t4gKovvl'
             },
             'modal7': {
                 spotify: 'https://open.spotify.com/playlist/2ivC5Xlo0rXsUM8j38vufy?si=4be0794be7ee4479',
