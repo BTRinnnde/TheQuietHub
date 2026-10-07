@@ -84,6 +84,14 @@
       platform,
       ...(linkPlaylist ? { playlist: linkPlaylist } : {})
     });
+
+    // Google Ads: only Spotify / Apple Music count as conversions.
+    if (
+      (platform === "spotify" || platform === "apple-music") &&
+      typeof window.tqhReportAdsConversion === "function"
+    ) {
+      window.tqhReportAdsConversion();
+    }
   }
 
   document.addEventListener("click", trackPlatformClick, true);
