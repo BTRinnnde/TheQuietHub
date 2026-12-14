@@ -245,6 +245,8 @@ document.addEventListener('DOMContentLoaded', () => {
             link.className = 'platform-icon';
             link.dataset.streamPlatform = platform;
             if (playlistSlug) link.dataset.streamPlaylist = playlistSlug;
+            if (playlistSlug === 'rain-sounds') link.dataset.streamVariant = 'steady-rain';
+            if (playlistSlug === 'thunder-sounds') link.dataset.streamVariant = 'thunderstorm';
             link.setAttribute('aria-label', label);
             link.addEventListener('click', (e) => e.stopPropagation());
 
